@@ -1,5 +1,3 @@
-# Midway Serverless 发布 v1.1，支持传统应用一步上云
-
 ![](https://img.alicdn.com/tfs/TB1o9jAPXT7gK0jSZFpXXaTkpXa-1997-991.png)
 
 Midway Serverless v1.0 发布之后，有不少同学来试用，提建议，感谢大家。
