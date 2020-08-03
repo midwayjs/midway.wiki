@@ -1,34 +1,28 @@
+## Introduction
+
+[Detailed introduction article: Alibaba Midway Serverless release v1.0](https://medium.com/@Lellansin/alibaba-midway-serverless-v1-0-lets-building-serverless-cloud-ecosystem-with-node-js-8a6d09a777a3)， welcome Star this repository.
+
 Midway Serverless is a serverless framework used to build Node.js cloud functions. Helps you significantly reduce maintenance costs and focus more on product development in the cloud-native era.
 
-- **Anti Vendor lock-in** ：We can deploy one project among multi places to avoid vendor lock-in.
-- **Cloud & End Integration** ：There are integration solutions for Community Front-end developers about React Vue etc.
-- **Code Reusable** ：every part of codes can be reusable, and can be quickly combined to complex application by the IoC capability of Framework.
-- **App Migratable** ：通过框架的运行时扩展能力，让 Egg.js 、Koa、Express.js 等传统应用无缝迁移至各云厂商的云函数。
+- 1、Make applications easier to maintain and delivering
+  - 🐦 Provided multiple sets of integrated development solutions for community front-end React, Vue, etc.;
+  - 🐯 Provides standard cloud platform function entry and exit parameter definitions;
+  - 🐶 Provides TypeScript support to facilitate application expansion and definition;
+  - 🐱 Provides a complete Midway system iconic dependency injection solution;
+- 2、 Ecology is more lightweight and free
+  - 🦁 The function system reuses the ecological and Web middleware capabilities of koa, which is more handy when dealing with traditional Web;
+  - 🐴 Provide an ecological chain of egg components reusing egg plug-ins, enterprise-level development links are simpler and smoother;
+  - 🐘 The decorator capabilities of the Midway system are unified, making the traditional Web migration to the Serverless system faster and better;
+- 3、Easier migration between platforms
+  - 🐒 By providing a unified configuration specification and entry smoothing mechanism, the code is basically the same on each platform;
+  - 🦊 Expanding the runtime APIs of different cloud platforms can not only load common inter-platform extensions, but also access the company's internal private deployment solutions;
 
+## Installation
 
-<br />Midway Serverless 是阿里巴巴集团发起的开源项目，由一个专业的 Node.js 架构团队进行维护。已大规模应用于阿里集团各 BU 线上业务，稳定承载了数千万的流量。
-
-## 安装
-
-
-> 国内用户建议使用 cnpm 加速 npm
-> 比如 npm install -g cnpm --registry=https://registry.npm.taobao.org
-> 然后将之后所有的 npm 命令替换为 cnpm
-
-
-
-:::warning
-windows 用户请使用 **git bash** 执行命令。
-:::
-
-<br />首先，你需要安装 Node（> 10.9)，以及 npm。<br />
+you need to install Node (> 10.9), and npm first.
 
 ```bash
 npm install @midwayjs/faas-cli -g
 ```
 
-<br />安装完成之后，在全局就拥有了 `f` 命令，你可以使用 `f -h` 查看拥有的能力。<br />
-
-:::info
-`@midwayjs/faas-cli` 是当前最新的函数开发命令行工具，包含了本地调用，调试，mock 发布等一系列能力。
-:::
+Then use `f -v` to check if it's success.
