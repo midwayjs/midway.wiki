@@ -1,13 +1,13 @@
 <a name="Dv8mj"></a>
-## 创建一个标准函数
+## create a function
 
-<br />执行下面的命令。<br />
+first of all, just type:
 
 ```bash
 f create
 ```
 
-<br />你会看到以下脚手架选择，选择 `faas-standard` 。<br />
+Then, let's select `faas-standard`:
 
 ```bash
 Generating boerplate...
@@ -23,7 +23,7 @@ Generating boerplate...
   faas-vue - A serverless example with vue
 ```
 
-<br />如图所示。<br />
+As we see:
 <br />![image.png](https://cdn.nlark.com/yuque/0/2020/png/501408/1586174778951-76ccbb2b-d1f7-4505-a3b6-6961df34c9e6.png#align=left&display=inline&height=326&margin=%5Bobject%20Object%5D&name=image.png&originHeight=652&originWidth=1580&size=94474&status=done&style=none&width=790)<br />
 <br />安装依赖。<br />
 
