@@ -27,4 +27,4 @@ Then use `f -v` to check if it's success.
 
 ## Quick Start
 
-- Deploy a [common function](https://github.com/midwayjs/midway/wiki/Common-Function)
+- Deploy a [standard function](https://github.com/midwayjs/midway/wiki/Standard-Function)
