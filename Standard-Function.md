@@ -24,18 +24,19 @@ Generating boerplate...
 ```
 
 As we see:
+
 <br />![image.png](https://cdn.nlark.com/yuque/0/2020/png/501408/1586174778951-76ccbb2b-d1f7-4505-a3b6-6961df34c9e6.png#align=left&display=inline&height=326&margin=%5Bobject%20Object%5D&name=image.png&originHeight=652&originWidth=1580&size=94474&status=done&style=none&width=790)<br />
-<br />安装依赖。<br />
+
+Install dependencies.
 
 ```bash
 npm install
 ```
 
-
 <a name="B36gc"></a>
-## 目录结构
+## Directory Structure
 
-<br />以下就是一个函数的最精简的结构，核心会包括一个 `f.yml` 标准化函数文件，以及 TypeScript 的项目结构。<br />
+Here is the most simplifying structure of one function. Including standard, `f.yml` 标准化函数文件，以及 TypeScript 的项目结构。<br />
 
 ```bash
 .
