@@ -24,3 +24,7 @@ npm install @midwayjs/faas-cli -g
 ```
 
 Then use `f -v` to check if it's success.
+
+## Quick Start
+
+https://github.com/midwayjs/midway/wiki/Common-Function
