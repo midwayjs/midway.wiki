@@ -2,7 +2,7 @@ Midway Serverless is a serverless framework used to build Node.js cloud function
 
 - **Anti Vendor lock-in** ：We can deploy one project among multi places to avoid vendor lock-in.
 - **Cloud & End Integration** ：There are integration solutions for Community Front-end developers about React Vue etc.
-- **Code Reusable** ：通过框架的依赖注入能力，让每一部分逻辑单元都天然可复用，可以快速方便地组合以生成复杂的应用。
+- **Code Reusable** ：every part of codes can be reusable, and can be quickly combined to complex application by the IoC capability of Framework.
 - **App Migratable** ：通过框架的运行时扩展能力，让 Egg.js 、Koa、Express.js 等传统应用无缝迁移至各云厂商的云函数。
 
 
