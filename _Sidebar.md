@@ -2,4 +2,4 @@
 
 ### Quick Start
 
-- [Standard Function](https://github.com/midwayjs/midway/wiki/Common-Function)
+- [Standard Function](https://github.com/midwayjs/midway/wiki/Standard-Function)
