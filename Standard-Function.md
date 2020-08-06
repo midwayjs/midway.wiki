@@ -104,16 +104,12 @@ package:						## built artifact name
 $ f invoke -f index
 ```
 
-:::info
-invoke commond is going to invoke local function directly, `-f` options used to specify function name.
-:::
-
-Due to we chose http trigger for this function, so our result would be wrapped by a JSON object.
+Result:
 
 ```
 --------- result start --------
 
-{"headers":{"Content-Type":["application/json; charset=utf-8"],"content-type":"text/plain"},"statusCode":200,"body":"hello world","base64Encoded":false}
+"hello world"
 
 --------- result end --------
 ```
@@ -122,4 +118,82 @@ Due to we chose http trigger for this function, so our result would be wrapped b
 <a name="lLHJ8"></a>
 ## Deploy
 
-TODO
+First check f.yml file, ensure your provider.name is aws. And the f.yml would seem like:
+
+```yaml
+service: serverless-hello-world
+
+provider:
+  name: aws                           # cloud platform name
+
+functions:
+  index:                              # functionName
+    handler: index.handler            # handler name
+    events:                           # function events
+      - http:
+          method: get
+
+package:
+  artifact: code.zip
+```
+
+Then just go:
+
+```
+f deploy
+```
+
+Sample output:
+
+```
+Start package
+Information
+ - BaseDir: /Users/lellansinhuang/workspace/aws-hello
+ - AnalyzeResult
+   ◎ ProjectType: midway_faas
+   ◎ MidwayRoot: .
+   ◎ TSCodeRoot: src
+   ◎ TSBuildTemporaryRoot: dist
+   ◎ PackageRoot: .serverless
+Install development dependencies...
+ - Find node_modules and skip...
+Copy Files to build directory...
+   ◎ Copy f.yml
+   ◎ Copy package-lock.json
+   ◎ Copy package.json
+   ◎ Copy tsconfig.json
+   ◎ Copy src/index.ts
+   ◎ Copy src/test.ts
+ - File copy complete
+Building Midway FaaS directory files...
+ - Using tradition build mode
+ - Build Midway FaaS complete
+Generate entry file...
+Install layers...
+ - Layers install complete
+Install production dependencies...
+ - Dependencies install complete
+Package artifact...
+ - Artifact file code.zip
+ - Zip size 1.66MB
+Start deploy by aws-sdk
+Check aws s3 bucket...
+Start upload artifact...
+  - artifact uploaded
+Start stack create
+  - generate stack template json
+  - creating stack request
+  - Stack [ms-stack-midway-hello] already exists
+  - upadte function
+  - upadte over
+  - stack already exists, do stack update
+  - generate stack template json
+  - creating stack request
+  - wait stack ready 
+    - checking..
+  - stack ready, check api url
+midway-hello-index test url https://xxxx/v1/
+Deploy over
+```
+
+Here is the test url for us to curl.
