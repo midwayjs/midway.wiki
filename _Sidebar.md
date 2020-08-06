@@ -1,4 +1,4 @@
-- [Introduction](https://github.com/midwayjs/midway/wiki/Introduction)
+- [Introduction](https://github.com/midwayjs/midway/wiki/)
 
 ### Quick Start
 
