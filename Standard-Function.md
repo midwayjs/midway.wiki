@@ -71,30 +71,6 @@ export class IndexService implements FunctionHandler {
 ```
 
 
-<a name="5TR67"></a>
-### Spec File
-
-`f.yml` is 是函数的定义文件，midway faas 通过这个文件，在构建时生成不同平台所能认识的文件，示例中的文件内容如下。<br />
-
-```yaml
-service:
-  name: serverless-hello-world				## Service name
-
-provider:
-  name: aws						## The provider you deploy
-  
-functions:						## Definition of functions
-  index:						   ## first function name `index`
-    handler: index.handler				   ## function entry
-    events:						   ## event triggers
-      - http:						     ## http trigger with GET /* support
-          method: get
-package:						## built artifact name
-  artifact: code.zip
-
-```
-
-
 <a name="QQ9vW"></a>
 ## Function Develop
 <a name="1ba3c167"></a>
@@ -121,19 +97,19 @@ Result:
 First check f.yml file, ensure your provider.name is aws. And the f.yml would seem like:
 
 ```yaml
-service: serverless-hello-world
+service:
+  name: serverless-hello-world				## Service name
 
 provider:
-  name: aws                           # cloud platform name
-
-functions:
-  index:                              # functionName
-    handler: index.handler            # handler name
-    events:                           # function events
-      - http:
+  name: aws						## The provider you deploy
+  
+functions:						## Definition of functions
+  index:						   ## first function name `index`
+    handler: index.handler				   ## function entry
+    events:						   ## event triggers
+      - http:						     ## http trigger with GET /* support
           method: get
-
-package:
+package:						## built artifact name
   artifact: code.zip
 ```
 
