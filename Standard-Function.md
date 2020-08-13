@@ -1,3 +1,13 @@
+## Installation
+
+you need to install Node (> 10.9), and npm first.
+
+```bash
+npm install @midwayjs/faas-cli -g
+```
+
+Then use `f -v` to check if it's success.
+
 <a name="Dv8mj"></a>
 ## create a function
 
