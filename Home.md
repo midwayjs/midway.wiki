@@ -17,16 +17,6 @@ Midway Serverless is a serverless framework used to build Node.js cloud function
   - 🐒 By providing a unified configuration specification and entry smoothing mechanism, the code is basically the same on each platform;
   - 🦊 Expanding the runtime APIs of different cloud platforms can not only load common inter-platform extensions, but also access the company's internal private deployment solutions;
 
-## Installation
-
-you need to install Node (> 10.9), and npm first.
-
-```bash
-npm install @midwayjs/faas-cli -g
-```
-
-Then use `f -v` to check if it's success.
-
 ## Quick Start
 
 - Deploy a [standard function](https://github.com/midwayjs/midway/wiki/Standard-Function)
