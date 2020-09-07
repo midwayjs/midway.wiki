@@ -9,10 +9,10 @@ The following is the simplest structure of a function. The core includes f.yml S
 
 ```
 .
-├── f.yml           # 标准化 spec 文件
-├── package.json    # 项目依赖
+├── f.yml           # standard specification file
+├── package.json    # project dependencies
 ├── src
-│   └── index.ts    # 函数入口
+│   └── index.ts    # function entry
 └── tsconfig.json
 ```
 
@@ -22,12 +22,12 @@ As the amount of code increases, subdirectories are required to standardize our 
 
 ```
 .
-├── f.yml             # 标准化 spec 文件
-├── package.json      # 项目依赖
+├── f.yml             # standard specification file
+├── package.json      # project dependencies
 ├── src
-│   ├── function          # 函数的入口目录
+│   ├── function          # function entry
 │   │   └── index.ts
-│   └── service           # 依赖的服务目录
+│   └── service           # DI services directory
 │       └── userService.ts
 └── tsconfig.json
 ```
